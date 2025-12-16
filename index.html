@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+   
+    <div class="container">
+        <div class="header">
+            <h1> My Tasks</h1>
+            <p>Stay Organized, Stay Productive</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="totalTasks">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="activeTasks">0</div>
+                <div class="stat-label">Active</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="completedTasks">0</div>
+                <div class="stat-label">Completed</div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+                <div class="datetime-container">
+                    <div class="date">
+                        <label>Set Date</label>
+                    <input type="date" id="todoDate"  title="Due date (optional)">
+                    </div>
+                <div class="date"><label>Set Time</label>
+                    <input type="time" id="todoTime" placeholder="Set Time" title="Due time (optional)">
+                </div>
+            </div>
+                    
+                <button id="addBtn">Add Task</button>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="active">Active</button>
+                <button class="filter-tab" data-filter="completed">Completed</button>
+            </div>
+        </div>
+
+        <div class="todo-list" id="todoList"></div>
+
+        <button class="clear-completed" id="clearCompletedBtn" style="display: none;">
+            Clear Completed
+        </button>
+    </div> 
+</body>
+</html>
